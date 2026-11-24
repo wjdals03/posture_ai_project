@@ -1,0 +1,26 @@
+{
+  "rows": 4213,
+  "sessions": 44,
+  "train_rows": 3489,
+  "test_rows": 724,
+  "test_session_ids": [
+    "ad7609c131eb",
+    "06b71b18d9eb",
+    "4cc029429b42",
+    "cfa28d540e65",
+    "2957f69f2ee3",
+    "fe1058ab2b23",
+    "3391aeb2472e",
+    "3dbb3a927384",
+    "7365f9c5e2aa"
+  ],
+  "accuracy": 0.356353591160221,
+  "balanced_accuracy": 0.32730237352452884,
+  "cv_balanced_accuracy": 0.38682125929716293,
+  "best_params": {
+    "class_weight": null,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "n_estimators": 200
+  }
+}

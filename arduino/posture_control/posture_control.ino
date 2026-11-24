@@ -16,7 +16,7 @@ const unsigned long EXTEND_MS = 5000;       // 5초 돌출
 const unsigned long HOLD_MS = 2000;         // 2초 정지
 const unsigned long RETRACT_MS = 5000;      // 5초 복귀
 const unsigned long SETTLE_MS = 3000;       // 복귀 후 3초 정지
-const int MOTOR_PWM=160;         //PWM 출력 세기
+const int MOTOR_PWM=200;         //PWM 출력 세기 기본 속도 160
 const bool MOTION_ENABLED=true; // 리니어 엑추에이터 모션 구동
 
 enum MotorState {

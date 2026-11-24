@@ -1,12 +1,21 @@
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Virtual environments
 .venv/
 venv/
+
+# Environment variables and secrets
 .env
 .streamlit/secrets.toml
 
-# 개인 측정 데이터
-data/*.csv
+# Data backups
+data/*_backup.csv
+data/*_before_*.csv
 
-# 용량이 큰 모델과 백업
-model/*.pkl
+# AI model backups
+model/*backup*.pkl
+model/posture_model_candidate.pkl
+    
