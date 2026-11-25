@@ -4,7 +4,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from serial_utils import show_ports, connect_arduino, read_sensor_data
+from src.serial_utils import show_ports, connect_arduino, read_sensor_data
 
 
 # ==========================================
@@ -12,7 +12,7 @@ from serial_utils import show_ports, connect_arduino, read_sensor_data
 # ==========================================
 
 # CSV 저장 경로
-DATA_DIR = Path(__file__).resolve().parent / "data"
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 CSV_FILE = DATA_DIR / "real_fsr_log.csv"
 
 # CSV 열 이름

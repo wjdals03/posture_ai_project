@@ -1,5 +1,5 @@
 """AI 자세 인식 프로젝트 | Streamlit 대시보드.
-실행: streamlit run app.py
+실행: python -m streamlit run dashboard/web_dashboard.py
 """
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_LOG = ROOT / "data" / "posture_log_v2.csv"
 STATUS_FILE = ROOT / "data" / "system_status.json"
 LABELS = {"correct": "정상 자세", "forward": "구부정 자세", "left": "좌측 기울어짐", "right": "우측 기울어짐", "no_pressure": "입력 없음"}
@@ -281,7 +281,7 @@ def render_dashboard():
     else:
         path = Path(log_path).expanduser()
         if not path.exists():
-            st.warning(f"로그 파일이 없습니다: {path}\n\n`serial_bridge.py`를 실행하거나 기존 Python AI 코드에서 CSV를 기록하세요.")
+            st.warning(f"로그 파일이 없습니다: {path}\n\n`python -m src.main`을 실행하여 CSV를 기록하세요.")
             df = normalize(pd.DataFrame())
         else:
             try:

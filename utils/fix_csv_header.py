@@ -2,7 +2,9 @@
 import csv
 from pathlib import Path
 
-CSV_FILE = Path("data/posture_labeled.csv")
+# 경로 설정
+BASE_DIR = Path(__file__).resolve().parent.parent
+CSV_FILE = BASE_DIR / "data" / "posture_labeled.csv"
 
 FIELDNAMES = [
     "timestamp",

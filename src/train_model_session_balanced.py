@@ -31,13 +31,13 @@ from sklearn.model_selection import (
     GridSearchCV
 )
 
-from preprocess import (
+from src.preprocess import (
     FEATURE_COLUMNS,
     extract_features
 )
 
-
-BASE_DIR = Path(__file__).resolve().parent
+# 경로 설정
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 DATA_FILE = (
     BASE_DIR / "data" / "posture_labeled.csv"

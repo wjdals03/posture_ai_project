@@ -5,7 +5,7 @@ from datetime import datetime
 from pathlib import Path
 from uuid import uuid4
 
-from serial_utils import (
+from src.serial_utils import (
     show_ports,
     connect_arduino,
     read_sensor_data
@@ -17,7 +17,8 @@ from serial_utils import (
 # 센서 통신 오류 감지 및 수집 상태 확인
 # ==========================================
 
-DATA_DIR = Path(__file__).resolve().parent / "data"
+# CSV 저장 경로
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 CSV_FILE = DATA_DIR / "posture_labeled.csv"
 
 # 자세별 수집 시간 (초)

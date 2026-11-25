@@ -1,21 +1,29 @@
-
-# Python cache
+# Python 캐시 파일
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
 
-# Virtual environments
+# Python 가상환경
 .venv/
 venv/
 
-# Environment variables and secrets
+# 환경변수 및 보안 정보
 .env
 .streamlit/secrets.toml
 
-# Data backups
-data/*_backup.csv
-data/*_before_*.csv
+# 개발 환경 및 운영체제 임시 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
-# AI model backups
-model/*backup*.pkl
-model/posture_model_candidate.pkl
-    
+# 개인 측정 데이터
+data/*.csv
+
+# 실시간 시스템 상태 및 임시 파일
+data/system_status.json
+data/*.tmp
+
+# 학습 모델 및 모델 백업
+model/*.pkl

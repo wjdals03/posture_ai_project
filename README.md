@@ -1,2 +1,1 @@
-# posture_ai_project
-AI-based Personalized Posture Recognition System
+AI 개인 맞춤형 자세교정 디바이스

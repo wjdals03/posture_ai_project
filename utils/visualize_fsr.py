@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 
 
 # 1. 파일 경로 설정
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 CSV_PATH = BASE_DIR / "data" / "posture_labeled.csv"
 OUTPUT_DIR = BASE_DIR / "data" / "graphs"
 

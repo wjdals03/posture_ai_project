@@ -8,16 +8,16 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from serial_utils import (
+from src.serial_utils import (
     available_ports,
     connect_arduino,
     read_arduino_event,
 )
-from predict import PosturePredictor
-from feedback_logic import FeedbackController
+from src.predict import PosturePredictor
+from src.feedback_logic import FeedbackController
 
-
-BASE_DIR = Path(__file__).resolve().parent
+# 경로 설정
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 LOG_FILE = BASE_DIR / "data" / "posture_log_v2.csv"
 STATUS_FILE = BASE_DIR / "data" / "system_status.json"
