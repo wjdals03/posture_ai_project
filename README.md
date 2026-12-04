@@ -8,9 +8,9 @@ FSR 압력센서와 머신러닝을 활용하여 착석 자세를 실시간으�
 
 ## 00. 프로젝트 시연 영상 (Demo)
 
-[![프로젝트 시연 영상](https://img.youtube.com/vi/eaBeVGNdw38/0.jpg)](https://www.youtube.com/watch?v=eaBeVGNdw38)
+[![프로젝트 시연 영상](https://img.youtube.com/vi/_sQZiorrrFU/0.jpg)](https://www.youtube.com/watch?v=_sQZiorrrFU)
 
-▶️ [프로젝트 시연 영상 보기](https://www.youtube.com/watch?v=eaBeVGNdw38)
+▶️ [프로젝트 시연 영상 보기](https://www.youtube.com/watch?v=_sQZiorrrFU)
 
 ### 프로젝트 논문 (Research Paper)
 
