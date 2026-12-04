@@ -6,7 +6,7 @@ FSR 압력센서와 머신러닝을 활용하여 착석 자세를 실시간으�
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
-## 00. 프로젝트 시연 영상 (Demo)
+## 00. 프로젝트 시연 영상 (Project Demo Video)
 
 [![프로젝트 시연 영상](https://img.youtube.com/vi/_sQZiorrrFU/0.jpg)](https://www.youtube.com/watch?v=_sQZiorrrFU)
 
